@@ -1,0 +1,118 @@
+
+// StudentController.cs
+
+using Microsoft.AspNetCore.Mvc;
+
+namespace Excellent.Controllers
+{
+    public class StudentController : Controller
+    {
+        public IActionResult Index()
+        {
+            return View();
+        }
+
+        public IActionResult education()
+        {
+            return View();
+        }
+
+        public IActionResult project()
+        {
+            return View();
+        }
+
+
+        public IActionResult references()
+        {
+            return View();
+        }
+
+    }
+}
+
+
+// project.cshtml
+
+
+<style>
+    table {
+        display: table !important;
+        width: 60%;
+        border-collapse: collapse;
+    }
+
+    thead {
+        display: table-header-group !important;
+    }
+
+    tbody {
+        display: table-row-group !important;
+    }
+
+    tr {
+        display: table-row !important;
+    }
+
+    th, td {
+        display: table-cell !important;
+        border: 1px solid black;
+        padding: 8px;
+    }
+</style>
+
+
+<h1>Projects</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Course</th>
+            <th>Title</th>
+            <th>Grade</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Web Programming</td>
+            <td>Student Management System</td>
+            <td>A+</td>
+        </tr>
+        <tr>
+            <td>Database System</td>
+            <td>Library Management System</td>
+            <td>A</td>
+        </tr>
+
+        <tr>
+            <td>Dot net </td>
+            <td>MVC/td>
+            <td>A+</td>
+        </tr>
+
+    </tbody>
+</table>
+
+
+//education.cshtml
+
+
+@{
+    ViewData["Title"] = "education";
+}
+
+<h1>education</h1>
+
+<ul>
+    <li>
+        <strong>HSC</strong><br />
+        Group: Science<br />
+        Year: 2022
+    </li>
+
+    <li>
+        <strong>SSC</strong><br />
+        Group: Science<br />
+        Year: 2020
+    </li>
+</ul>
